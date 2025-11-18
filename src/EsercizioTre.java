@@ -2,8 +2,8 @@ import java.sql.SQLOutput;
 
 public class EsercizioTre {
     public static void main(String[] args) {
-        final String nome = "Emanuele ";
-        final String cognome = "Palmitessa";
+        String nome = "Emanuele ";
+        String cognome = "Palmitessa";
         int lunghezzaNome = nome.length();
         int lunghezzaCognome = cognome.length();
         int sommaLunghezze = lunghezzaNome + lunghezzaCognome;
